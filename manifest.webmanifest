@@ -1,7 +1,0 @@
-{
-  "name": "Racket",
-  "short_name": "Racket",
-  "display": "fullscreen",
-  "orientation": "landscape",
-  "start_url": "."
-}
